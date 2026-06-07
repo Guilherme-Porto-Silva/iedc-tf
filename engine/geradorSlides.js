@@ -22,7 +22,7 @@ const topicos_abordados = [
         "Bernardo",
           "Guilherme Teodoro",
             "João Pedro",
-              "Márcio"],
+              "Márcio Morais"],
 
     ["Período de <em>1945 a 1955</em>.",
       "Programadores operando hardware <em>fisicamente</em>.",
